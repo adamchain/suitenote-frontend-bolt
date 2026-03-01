@@ -1,0 +1,32 @@
+/**
+ * ModulePage — standard page layout for every module.
+ * Eliminates repeated inline paddings and header styles.
+ */
+.sn-page {
+  padding: var(--sn-space-xl);
+}
+
+.sn-page-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.sn-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--sn-text-primary);
+}
+
+.sn-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sn-space-sm);
+}
+
+.sn-page-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

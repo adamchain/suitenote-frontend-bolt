@@ -1,0 +1,8 @@
+[build]
+builder = "nixpacks"
+buildCommand = "npm run build -w @standard/shared && npm run build -w @standard/web"
+
+[deploy]
+startCommand = "node scripts/serve-web.cjs"
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10

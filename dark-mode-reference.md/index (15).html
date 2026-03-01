@@ -1,0 +1,759 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   xAI - Grok
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000;
+            color: #fff;
+        }
+        .grok-outline-text {
+            font-size: 25vw;
+            line-height: 1;
+            font-weight: 900;
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: -1;
+            white-space: nowrap;
+        }
+        .star-bg {
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.15) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+        .footer-gradient {
+            background: linear-gradient(to bottom, #000 0%, #000 80%, #3d1a0a 100%);
+        }
+  </style>
+ </head>
+ <body class="overflow-x-hidden">
+  <!-- Navigation -->
+  <nav class="flex items-center justify-between px-8 py-6 fixed top-0 w-full z-50 bg-black/50 backdrop-blur-md">
+   <div class="flex items-center space-x-8">
+    <a class="text-2xl font-bold" href="#">
+     <svg fill="none" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M18.901 4H22.124L15.082 12.048L23.366 23H16.88L11.801 16.359L5.988 23H2.763L10.295 14.393L2.366 4H9.017L13.607 10.068L18.901 4ZM17.77 21.074H19.556L8.045 5.838H6.128L17.77 21.074Z" fill="white">
+      </path>
+     </svg>
+    </a>
+    <div class="hidden md:flex space-x-6 text-xs font-medium tracking-widest text-gray-400">
+     <a class="hover:text-white transition" href="#">
+      GROK
+     </a>
+     <a class="hover:text-white transition" href="#">
+      API
+     </a>
+     <a class="hover:text-white transition" href="#">
+      COMPANY
+     </a>
+     <a class="hover:text-white transition" href="#">
+      COLOSSUS
+     </a>
+     <a class="hover:text-white transition" href="#">
+      SPACEX
+     </a>
+     <a class="hover:text-white transition" href="#">
+      CAREERS
+     </a>
+     <a class="hover:text-white transition" href="#">
+      NEWS
+     </a>
+     <a class="hover:text-white transition" href="#">
+      SHOP
+     </a>
+    </div>
+   </div>
+   <button class="border border-white/20 px-4 py-1.5 text-[10px] font-bold tracking-widest hover:bg-white hover:text-black transition">
+    TRY GROK
+   </button>
+  </nav>
+  <!-- Hero Section -->
+  <section class="relative h-screen flex flex-col items-center justify-center px-4">
+   <div class="grok-outline-text">
+    Grok 4
+   </div>
+   <div class="w-full max-w-3xl relative mb-12">
+    <div class="relative">
+     <input class="w-full bg-black/40 border border-white/20 rounded-2xl py-6 px-8 text-lg focus:outline-none focus:border-white/40 transition" placeholder="What do you want to know?" type="text"/>
+     <button class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/10 p-2 rounded-lg hover:bg-white/20 transition">
+      <i class="fas fa-arrow-up text-white">
+      </i>
+     </button>
+    </div>
+   </div>
+   <div class="absolute bottom-12 left-8 right-8 flex flex-col md:flex-row items-end md:items-center justify-between">
+    <div class="mb-8 md:mb-0">
+     <i class="fas fa-arrow-down text-white/40">
+     </i>
+    </div>
+    <div class="max-w-xl text-center md:text-left">
+     <p class="text-sm text-gray-400 leading-relaxed mb-6">
+      Grok is your truth-seeking AI companion for unfiltered answers with advanced capabilities in reasoning, coding, and visual processing.
+     </p>
+     <div class="flex space-x-4 justify-center md:justify-start">
+      <button class="bg-white text-black px-6 py-2 text-[10px] font-bold tracking-widest flex items-center">
+       TRY GROK
+       <i class="fas fa-arrow-up rotate-45 ml-2">
+       </i>
+      </button>
+      <button class="border border-white/20 px-6 py-2 text-[10px] font-bold tracking-widest flex items-center hover:bg-white/10 transition">
+       BUILD WITH API
+       <i class="fas fa-arrow-up rotate-45 ml-2">
+       </i>
+      </button>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Intelligent Answers Section -->
+  <section class="py-32 px-8 max-w-7xl mx-auto">
+   <div class="grid md:grid-cols-2 gap-12 mb-16">
+    <h2 class="text-5xl font-medium leading-tight">
+     Get intelligent
+     <br/>
+     answers from Grok
+    </h2>
+    <p class="text-gray-400 text-sm leading-relaxed self-end">
+     Get intelligent answers from Grok. Featuring frontier capabilities in conversation, coding, reasoning, and voice.
+    </p>
+   </div>
+   <div class="relative mb-12">
+    <img alt="A mockup showing the Grok interface on a desktop browser and a mobile phone side-by-side. The interface is dark-themed with a chat input and various AI features." class="w-full rounded-3xl border border-white/10" height="600" src="https://replicate.delivery/xezq/ihawkCPcX74hA5XIuBlLYezIE126EsGtKp5wCN6YXMoPNKDLA/out.png" width="1200"/>
+   </div>
+   <div class="flex flex-wrap justify-center gap-4">
+    <button class="bg-white text-black px-6 py-2 rounded-full text-[10px] font-bold tracking-widest flex items-center">
+     GROK WEB
+     <i class="fas fa-arrow-up rotate-45 ml-2">
+     </i>
+    </button>
+    <button class="border border-white/20 px-6 py-2 rounded-full text-[10px] font-bold tracking-widest flex items-center hover:bg-white/10 transition">
+     GROK ON X
+     <i class="fas fa-arrow-up rotate-45 ml-2">
+     </i>
+    </button>
+    <button class="border border-white/20 px-6 py-2 rounded-full text-[10px] font-bold tracking-widest flex items-center hover:bg-white/10 transition">
+     IOS
+     <i class="fas fa-arrow-up rotate-45 ml-2">
+     </i>
+    </button>
+    <button class="border border-white/20 px-6 py-2 rounded-full text-[10px] font-bold tracking-widest flex items-center hover:bg-white/10 transition">
+     ANDROID
+     <i class="fas fa-arrow-up rotate-45 ml-2">
+     </i>
+    </button>
+   </div>
+  </section>
+  <!-- Deep Work Section -->
+  <section class="py-32 px-8 max-w-7xl mx-auto">
+   <div class="grid md:grid-cols-2 gap-12 mb-24">
+    <h2 class="text-5xl font-medium leading-tight">
+     A trusted assistant
+     <br/>
+     for deep work
+    </h2>
+    <p class="text-gray-400 text-sm leading-relaxed self-end">
+     Grok can create rich documents, write code, and has the most real-time search capabilities of any AI model.
+    </p>
+   </div>
+   <div class="grid md:grid-cols-3 gap-8">
+    <!-- Realtime Search -->
+    <div class="space-y-8">
+     <div>
+      <h3 class="text-xl font-medium mb-4">
+       Realtime search
+      </h3>
+      <p class="text-gray-400 text-sm leading-relaxed">
+       Gain insights from X trends, analyzing real-time data and user sentiment across industries.
+      </p>
+     </div>
+     <div class="space-y-4">
+      <div class="flex justify-end">
+       <div class="bg-white/10 px-4 py-2 rounded-2xl text-xs flex items-center">
+        What's new with Grok?
+        <div class="w-6 h-6 bg-gray-600 rounded-full ml-3 flex items-center justify-center text-[10px]">
+         <i class="fas fa-user">
+         </i>
+        </div>
+       </div>
+      </div>
+      <div class="bg-[#111] border border-white/10 rounded-2xl p-6 space-y-4">
+       <div class="flex items-center space-x-3">
+        <div class="w-8 h-8 bg-white rounded-lg flex items-center justify-center text-black font-bold text-xs">
+         xI
+        </div>
+        <div>
+         <div class="text-xs font-bold">
+          xAI
+         </div>
+         <div class="text-[10px] text-gray-500">
+          @xAI
+         </div>
+        </div>
+       </div>
+       <p class="text-xs text-gray-300 leading-relaxed">
+        This is it: The world's smartest AI, Grok 4, now available to SuperGrok users.
+        <br/>
+        <br/>
+        Try Grok 4 now:
+        <span class="text-blue-400">
+         https://grok.com
+        </span>
+        <br/>
+        <br/>
+        SuperGrok Heavy users will also have access to Grok 4 Heavy, for your more challenging tasks.
+       </p>
+       <div class="text-[10px] text-gray-500">
+        07 Jul, 2025
+       </div>
+      </div>
+     </div>
+    </div>
+    <!-- Understand Documents -->
+    <div class="space-y-8">
+     <div>
+      <h3 class="text-xl font-medium mb-4">
+       Understand documents
+      </h3>
+      <p class="text-gray-400 text-sm leading-relaxed">
+       Condense lengthy documents into concise summaries, highlighting key points and actionable findings.
+      </p>
+     </div>
+     <div class="space-y-4">
+      <div class="flex justify-end">
+       <div class="bg-white/10 px-4 py-2 rounded-2xl text-xs flex items-center">
+        Analyze this document
+        <div class="w-6 h-6 bg-gray-600 rounded-full ml-3 flex items-center justify-center text-[10px]">
+         <i class="fas fa-user">
+         </i>
+        </div>
+       </div>
+      </div>
+      <div class="bg-[#111] border border-white/10 rounded-2xl p-6">
+       <p class="text-xs text-gray-300 leading-relaxed">
+        Through comprehensive document analysis, the platform identified key trends across 1,245 reports submitted in Q3 2024.
+        <br/>
+        <br/>
+        The data revealed a 17% increase in operational year-over-year, primarily driven by supply chain disruptions and labor shortages.
+        <br/>
+        <br/>
+        Revenue growth, however, remained steady with 62% of companies exceeding their profit earnings. Sector-specific insights showed that technology and healthcare outperformed other industries, contributing 28% and 19% to total revenue, respectively.
+       </p>
+      </div>
+     </div>
+    </div>
+    <!-- Supercharge Code -->
+    <div class="space-y-8">
+     <div>
+      <h3 class="text-xl font-medium mb-4">
+       Supercharge your code
+      </h3>
+      <p class="text-gray-400 text-sm leading-relaxed">
+       Receive code guidance, solutions, and best practices without executing or debugging.
+      </p>
+     </div>
+     <div class="space-y-4">
+      <div class="flex justify-end">
+       <div class="bg-white/10 px-4 py-2 rounded-2xl text-xs flex items-center">
+        Write a debounce hook in React
+        <div class="w-6 h-6 bg-gray-600 rounded-full ml-3 flex items-center justify-center text-[10px]">
+         <i class="fas fa-user">
+         </i>
+        </div>
+       </div>
+      </div>
+      <div class="bg-[#111] border border-white/10 rounded-2xl p-6 font-mono text-[10px] text-gray-300 overflow-hidden">
+       <div class="text-gray-500 mb-2">
+        javascript
+       </div>
+       <div class="space-y-1">
+        <div>
+         import { useState, useEffect } from 'react';
+        </div>
+        <br/>
+        <div>
+         function
+         <span class="text-blue-400">
+          useDebounce
+         </span>
+         (value, delay) {
+        </div>
+        <div class="pl-4">
+         const [debouncedValue, setDebouncedValue] = useState(value);
+        </div>
+        <br/>
+        <div class="pl-4">
+         useEffect(() =&gt; {
+        </div>
+        <div class="pl-8">
+         const timer =
+         <span class="text-yellow-500">
+          setTimeout
+         </span>
+         (() =&gt; {
+        </div>
+        <div class="pl-12">
+         setDebouncedValue(value);
+        </div>
+        <div class="pl-8">
+         }, delay);
+        </div>
+        <br/>
+        <div class="pl-8">
+         return () =&gt;
+         <span class="text-yellow-500">
+          clearTimeout
+         </span>
+         (timer);
+        </div>
+        <div class="pl-4">
+         }, [value, delay]);
+        </div>
+        <br/>
+        <div class="pl-4">
+         return debouncedValue;
+        </div>
+        <div>
+         }
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- SuperGrok Section -->
+  <section class="py-48 star-bg relative overflow-hidden">
+   <div class="max-w-2xl mx-auto text-center px-8">
+    <div class="flex items-center justify-center space-x-3 mb-8">
+     <svg fill="none" height="32" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2L14.5 9.5H22L16 14L18.5 21.5L12 17L5.5 21.5L8 14L2 9.5H9.5L12 2Z" fill="white">
+      </path>
+     </svg>
+     <h2 class="text-4xl font-bold tracking-tight">
+      SuperGrok
+     </h2>
+    </div>
+    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+     Do more with Grok. Unlock a
+     <span class="text-white font-bold">
+      SuperGrok
+     </span>
+     subscription on Grok.com.
+    </p>
+    <p class="text-gray-400 text-sm leading-relaxed mb-12">
+     We've just launched
+     <span class="text-white font-bold">
+      SuperGrok Heavy
+     </span>
+     , providing access to Grok Heavy and much higher rate limits.
+    </p>
+    <button class="border border-white/20 px-8 py-3 text-[10px] font-bold tracking-widest flex items-center mx-auto hover:bg-white/10 transition">
+     SIGN UP NOW
+     <i class="fas fa-arrow-up rotate-45 ml-2">
+     </i>
+    </button>
+   </div>
+  </section>
+  <!-- Feature Deep Dives -->
+  <section class="border-t border-white/10">
+   <!-- Grok Heavy -->
+   <div class="grid md:grid-cols-2 border-b border-white/10">
+    <div class="p-16 md:p-24 flex flex-col justify-center border-r border-white/10">
+     <h2 class="text-5xl font-medium mb-2">
+      Deep dive with
+     </h2>
+     <h3 class="text-5xl font-medium text-gray-500 mb-12">
+      Grok Heavy
+     </h3>
+     <p class="text-gray-400 text-sm leading-relaxed mb-12 max-w-md">
+      The most powerful version of Grok. Now available with a SuperGrok Heavy subscription on all platforms.
+     </p>
+     <button class="border border-white/20 px-8 py-3 text-[10px] font-bold tracking-widest flex items-center w-fit hover:bg-white/10 transition">
+      DIVE DEEP
+      <i class="fas fa-arrow-up rotate-45 ml-2">
+      </i>
+     </button>
+    </div>
+    <div class="p-16 md:p-24 flex items-center justify-center bg-[#050505]">
+     <div class="w-full max-w-md space-y-8">
+      <div class="flex justify-center mb-8">
+       <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-gray-400">
+        <i class="fas fa-user">
+        </i>
+       </div>
+      </div>
+      <div class="bg-black border border-white/10 rounded-xl p-6">
+       <div class="flex justify-between items-center mb-4">
+        <span class="text-xs font-bold">
+         Grok 4 Heavy
+        </span>
+       </div>
+       <div class="flex justify-between items-center text-[10px] text-gray-500">
+        <span class="flex items-center">
+         <span class="w-2 h-2 bg-orange-500 rounded-full mr-2">
+         </span>
+         PROCESSING
+        </span>
+        <span>
+         ~ 10 MIN LEFT
+        </span>
+       </div>
+      </div>
+      <div class="grid grid-cols-3 gap-4">
+       <div class="bg-black border border-white/10 rounded-xl p-4 text-[8px]">
+        <div class="flex items-center mb-2">
+         <span class="w-1.5 h-1.5 bg-orange-500 rounded-full mr-1.5">
+         </span>
+         AGENT 1
+        </div>
+        <div class="text-gray-500 mb-2">
+         ~ 10 MIN LEFT
+        </div>
+        <div class="h-1 bg-gray-800 rounded-full overflow-hidden">
+         <div class="w-1/2 h-full bg-gray-600">
+         </div>
+        </div>
+       </div>
+       <div class="bg-black border border-white/10 rounded-xl p-4 text-[8px]">
+        <div class="flex items-center mb-2">
+         <span class="w-1.5 h-1.5 bg-orange-500 rounded-full mr-1.5">
+         </span>
+         AGENT 2
+        </div>
+        <div class="text-gray-500 mb-2">
+         ~ 10 MIN LEFT
+        </div>
+        <div class="h-1 bg-gray-800 rounded-full overflow-hidden">
+         <div class="w-1/3 h-full bg-gray-600">
+         </div>
+        </div>
+       </div>
+       <div class="bg-black border border-white/10 rounded-xl p-4 text-[8px]">
+        <div class="flex items-center mb-2">
+         <span class="w-1.5 h-1.5 bg-orange-500 rounded-full mr-1.5">
+         </span>
+         AGENT 3
+        </div>
+        <div class="text-gray-500 mb-2">
+         ~ 10 MIN LEFT
+        </div>
+        <div class="h-1 bg-gray-800 rounded-full overflow-hidden">
+         <div class="w-1/4 h-full bg-gray-600">
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+   <!-- Grok Think -->
+   <div class="grid md:grid-cols-2 border-b border-white/10">
+    <div class="p-16 md:p-24 flex flex-col justify-center border-r border-white/10">
+     <h2 class="text-5xl font-medium mb-2">
+      Find meaning with
+     </h2>
+     <h3 class="text-5xl font-medium text-gray-500 mb-12">
+      Grok Think
+     </h3>
+     <p class="text-gray-400 text-sm leading-relaxed mb-12 max-w-md">
+      Discover profound insights with Grok Think, connecting dots and revealing truths in complex ideas.
+     </p>
+     <button class="border border-white/20 px-8 py-3 text-[10px] font-bold tracking-widest flex items-center w-fit hover:bg-white/10 transition">
+      FIND ANSWERS
+      <i class="fas fa-arrow-up rotate-45 ml-2">
+      </i>
+     </button>
+    </div>
+    <div class="p-16 md:p-24 flex items-center justify-center bg-[#050505]">
+     <div class="w-full max-w-md h-32 bg-white/5 rounded-3xl border border-white/10">
+     </div>
+    </div>
+   </div>
+   <!-- Grok Voice -->
+   <div class="grid md:grid-cols-2">
+    <div class="p-16 md:p-24 flex flex-col justify-center border-r border-white/10">
+     <h2 class="text-5xl font-medium mb-2">
+      Talk with
+     </h2>
+     <h3 class="text-5xl font-medium text-gray-500 mb-12">
+      Grok Voice
+     </h3>
+     <p class="text-gray-400 text-sm leading-relaxed mb-12 max-w-md">
+      Engage in seamless conversations with Grok Voice, experiencing natural, fluid dialogue like never before.
+     </p>
+     <button class="border border-white/20 px-8 py-3 text-[10px] font-bold tracking-widest flex items-center w-fit hover:bg-white/10 transition">
+      START TALKING
+      <i class="fas fa-arrow-up rotate-45 ml-2">
+      </i>
+     </button>
+    </div>
+    <div class="p-16 md:p-24 flex items-center justify-center bg-[#050505] relative overflow-hidden">
+     <div class="absolute inset-0 bg-gradient-to-br from-purple-900/20 via-transparent to-orange-900/20 blur-3xl">
+     </div>
+     <div class="w-full h-full bg-gradient-to-t from-black via-transparent to-transparent absolute bottom-0">
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Image Generation Section -->
+  <section class="py-32 px-8">
+   <div class="max-w-7xl mx-auto">
+    <div class="text-[10px] font-bold tracking-widest text-gray-500 mb-8">
+     [ IMAGE GENERATION ]
+    </div>
+    <div class="flex justify-between items-end mb-12">
+     <h2 class="text-5xl font-medium leading-tight">
+      Transform text
+      <br/>
+      into visual realities
+     </h2>
+     <div class="flex space-x-4">
+      <button class="text-gray-500 hover:text-white transition">
+       <i class="fas fa-arrow-left">
+       </i>
+      </button>
+      <button class="text-gray-500 hover:text-white transition">
+       <i class="fas fa-arrow-right">
+       </i>
+      </button>
+     </div>
+    </div>
+    <div class="flex space-x-8 overflow-x-auto pb-8 no-scrollbar">
+     <div class="min-w-[500px] space-y-4">
+      <img alt="A stylized, colorful digital painting of a Lockheed SR-71 Blackbird flying through a vibrant, abstract sky with swirling blue and red clouds." class="w-full rounded-2xl" height="400" src="https://replicate.delivery/xezq/hs4zaM1UtvLyCNCSkEH8KY0v8xE9RcR2fcJLBcf8almdaUGWA/out.png" width="600"/>
+      <p class="text-[10px] text-gray-500">
+       Lockheed SR-71 Blackbird flying through an abstract sky.
+      </p>
+     </div>
+     <div class="min-w-[500px] space-y-4">
+      <img alt="An astronaut in a detailed white space suit standing on the rocky surface of an alien planet. In the background, there are multiple moons and a futuristic spaceship." class="w-full rounded-2xl" height="400" src="https://replicate.delivery/xezq/FxAxlfkJe3r38kTo0ainn9kMQpF5th5LjFXSW18OogTf0oMsA/out.png" width="600"/>
+      <p class="text-[10px] text-gray-500">
+       An astronaut standing on the surface of an alien planet, with a spaceship in the background and multiple moons in the sky.
+      </p>
+     </div>
+     <div class="min-w-[500px] space-y-4">
+      <img alt="A dramatic landscape of a volcano surrounded by dark, jagged rocks and a misty atmosphere." class="w-full rounded-2xl" height="400" src="https://replicate.delivery/xezq/TAi8Fy2WUt4jOtlelQvUlbea3bKdXyV4GUbTGfxm2bf6pRZYB/out.png" width="600"/>
+      <p class="text-[10px] text-gray-500">
+       A volcano surrounded by...
+      </p>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Available Anywhere Section -->
+  <section class="py-32 px-8 max-w-7xl mx-auto">
+   <div class="flex flex-col md:flex-row justify-between items-center mb-16">
+    <h2 class="text-5xl font-medium mb-8 md:mb-0">
+     Available anywhere.
+    </h2>
+    <div class="flex flex-wrap justify-center gap-4">
+     <button class="bg-white text-black px-6 py-2 rounded-full text-[10px] font-bold tracking-widest flex items-center">
+      GROK WEB
+      <i class="fas fa-arrow-up rotate-45 ml-2">
+      </i>
+     </button>
+     <button class="border border-white/20 px-6 py-2 rounded-full text-[10px] font-bold tracking-widest flex items-center hover:bg-white/10 transition">
+      GROK ON X
+      <i class="fas fa-arrow-up rotate-45 ml-2">
+      </i>
+     </button>
+     <button class="border border-white/20 px-6 py-2 rounded-full text-[10px] font-bold tracking-widest flex items-center hover:bg-white/10 transition">
+      IOS
+      <i class="fas fa-arrow-up rotate-45 ml-2">
+      </i>
+     </button>
+     <button class="border border-white/20 px-6 py-2 rounded-full text-[10px] font-bold tracking-widest flex items-center hover:bg-white/10 transition">
+      ANDROID
+      <i class="fas fa-arrow-up rotate-45 ml-2">
+      </i>
+     </button>
+    </div>
+   </div>
+   <div class="bg-[#080808] rounded-[40px] p-24 flex flex-col items-center justify-center border border-white/5 min-h-[600px]">
+    <div class="text-[10px] font-bold tracking-[0.3em] text-gray-500 mb-12">
+     LET'S PLAY
+    </div>
+    <div class="space-y-6 text-center">
+     <div class="flex items-center justify-center space-x-4">
+      <span class="text-gray-600">
+       [
+      </span>
+      <span class="text-xl font-medium tracking-widest">
+       PONG
+      </span>
+      <span class="text-gray-600">
+       ]
+      </span>
+     </div>
+     <div class="text-xl font-medium tracking-widest text-gray-600 hover:text-white cursor-pointer transition">
+      TETRIS
+     </div>
+     <div class="text-xl font-medium tracking-widest text-gray-600 hover:text-white cursor-pointer transition">
+      SNAKE
+     </div>
+     <div class="text-xl font-medium tracking-widest text-gray-600 hover:text-white cursor-pointer transition">
+      ASTEROIDS
+     </div>
+    </div>
+    <div class="mt-32 flex flex-col items-center">
+     <div class="text-[8px] text-gray-600 mb-4">
+      Powered by
+     </div>
+     <div class="flex items-center space-x-2">
+      <svg fill="none" height="20" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+       <path d="M12 2L14.5 9.5H22L16 14L18.5 21.5L12 17L5.5 21.5L8 14L2 9.5H9.5L12 2Z" fill="#444">
+       </path>
+      </svg>
+      <span class="text-xl font-bold text-gray-600">
+       Grok
+      </span>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer-gradient pt-32 pb-16 px-8">
+   <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 mb-32">
+    <div class="space-y-6">
+     <h4 class="text-[10px] font-bold tracking-widest text-gray-500">
+      TRY GROK ON
+     </h4>
+     <ul class="space-y-4 text-xs text-gray-400">
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Web
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        iOS
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Android
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Grok on X
+       </a>
+      </li>
+     </ul>
+    </div>
+    <div class="space-y-6">
+     <h4 class="text-[10px] font-bold tracking-widest text-gray-500">
+      PRODUCTS
+     </h4>
+     <ul class="space-y-4 text-xs text-gray-400">
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Grok
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        X
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        API
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Grok Enterprise
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Grokipedia
+       </a>
+      </li>
+     </ul>
+    </div>
+    <div class="space-y-6">
+     <h4 class="text-[10px] font-bold tracking-widest text-gray-500">
+      COMPANY
+     </h4>
+     <ul class="space-y-4 text-xs text-gray-400">
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Company
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Careers
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Contact
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        News
+       </a>
+      </li>
+     </ul>
+    </div>
+    <div class="space-y-6">
+     <h4 class="text-[10px] font-bold tracking-widest text-gray-500">
+      RESOURCES
+     </h4>
+     <ul class="space-y-4 text-xs text-gray-400">
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Documentation
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Privacy policy
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Security
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Safety
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Legal
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-white transition" href="#">
+        Status
+       </a>
+      </li>
+     </ul>
+    </div>
+   </div>
+  </footer>
+ </body>
+</html>

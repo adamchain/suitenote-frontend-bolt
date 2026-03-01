@@ -1,0 +1,43 @@
+# ============================================
+# Bolt.new: limit AI context to frontend (web + styles) only.
+# Excluded paths are hidden from the AI; build/runtime unchanged.
+# ============================================
+
+# ---- Exclude entire backend and other packages ----
+packages/api/
+
+# ---- Dependencies and build outputs (always exclude) ----
+node_modules/
+**/node_modules/
+.next/
+dist/
+build/
+**/dist/
+**/build/
+coverage/
+**/coverage/
+.turbo/
+
+# ---- Env and secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- IDE / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Logs and temp ----
+*.log
+tmp/
+temp/
+*.tmp
+*.bak
+*.tsbuildinfo
+
+# ---- Lockfiles (optional: uncomment if still over limit) ----
+# package-lock.json
+# pnpm-lock.yaml
+# yarn.lock

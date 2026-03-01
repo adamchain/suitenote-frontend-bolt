@@ -1,0 +1,53 @@
+/**
+ * Button — primary, secondary, ghost. Matches login page style.
+ */
+.sn-btn {
+  padding: 8px 14px;
+  border-radius: var(--sn-radius-sm);
+  border: 1px solid var(--sn-border-subtle);
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.sn-btn-primary {
+  background: var(--sn-accent);
+  color: white;
+  border-color: var(--sn-accent);
+}
+
+.sn-btn-primary:hover {
+  background: var(--sn-accent-hover);
+  border-color: var(--sn-accent-hover);
+}
+
+.sn-btn-secondary {
+  background: transparent;
+  color: var(--sn-text-primary);
+}
+
+.sn-btn-secondary:hover {
+  background: var(--sn-bg-hover);
+}
+
+.sn-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--sn-text-secondary);
+}
+
+.sn-btn-ghost:hover {
+  background: var(--sn-bg-hover);
+  color: var(--sn-text-primary);
+}
+
+.sn-btn-danger {
+  background: var(--sn-danger);
+  color: white;
+  border-color: var(--sn-danger);
+}
+
+.sn-btn-danger:hover {
+  opacity: 0.9;
+}

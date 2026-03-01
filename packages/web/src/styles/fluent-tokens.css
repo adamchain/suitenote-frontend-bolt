@@ -1,0 +1,171 @@
+/**
+ * Fluent-style design tokens — trial on Tasks page, then use globally.
+ * Imported in index.css. Use CSS vars like var(--ft-text-primary), var(--ft-bg-elevated-secondary).
+ */
+
+:root {
+  /* ---- Base ---- */
+  --ft-font-mono: "ui-monospace", "SFMono-Regular", "SF Mono", "Menlo", "Consolas", "Liberation Mono", monospace;
+  --ft-spacing: 0.25rem;
+  --ft-default-font-family: "ui-sans-serif", "-apple-system", "system-ui", "Segoe UI", "Helvetica", "Apple Color Emoji", "Arial", sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";
+  --ft-default-mono-font-family: "ui-monospace", "SFMono-Regular", "SF Mono", "Menlo", "Consolas", "Liberation Mono", monospace;
+
+  /* ---- Breakpoints & containers ---- */
+  --ft-breakpoint-md: 48rem;
+  --ft-breakpoint-lg: 64rem;
+  --ft-breakpoint-xl: 80rem;
+  --ft-breakpoint-2xl: 96rem;
+  --ft-container-xs: 20rem;
+  --ft-container-sm: 24rem;
+  --ft-container-md: 28rem;
+  --ft-container-lg: 32rem;
+  --ft-container-xl: 36rem;
+  --ft-container-2xl: 42rem;
+  --ft-container-3xl: 48rem;
+  --ft-container-4xl: 56rem;
+  --ft-container-5xl: 64rem;
+  --ft-container-6xl: 72rem;
+  --ft-container-7xl: 80rem;
+
+  /* ---- Type scale ---- */
+  --ft-text-xs: 0.75rem;
+  --ft-text-xs--line-height: 1.333;
+  --ft-text-sm: 0.875rem;
+  --ft-text-sm--line-height: 1.43;
+  --ft-text-base: 1rem;
+  --ft-text-base--line-height: 1.5;
+  --ft-text-lg: 1.125rem;
+  --ft-text-lg--line-height: 1.56;
+  --ft-text-xl: 1.25rem;
+  --ft-text-xl--line-height: 1.4;
+  --ft-text-2xl: 1.5rem;
+  --ft-text-2xl--line-height: 1.33;
+  --ft-text-3xl: 1.875rem;
+  --ft-text-3xl--line-height: 1.2;
+  --ft-text-4xl: 2.25rem;
+  --ft-text-4xl--line-height: 1.11;
+  --ft-text-5xl: 3rem;
+  --ft-text-5xl--line-height: 1;
+  --ft-text-6xl: 3.75rem;
+  --ft-text-6xl--line-height: 1;
+  --ft-text-7xl: 4.5rem;
+  --ft-text-7xl--line-height: 1;
+
+  /* ---- Semantic type ---- */
+  --ft-text-heading-2: 1.5rem;
+  --ft-text-heading-2--line-height: 1.75rem;
+  --ft-text-heading-2--letter-spacing: -0.015625rem;
+  --ft-text-heading-2--font-weight: 600;
+  --ft-text-heading-app: 1.75rem;
+  --ft-text-heading-app--line-height: 2.125rem;
+  --ft-text-heading-app--letter-spacing: 0.02375rem;
+  --ft-text-heading-app--font-weight: 500;
+  --ft-text-heading-3: 1.125rem;
+  --ft-text-heading-3--line-height: 1.625rem;
+  --ft-text-heading-3--letter-spacing: -0.028125rem;
+  --ft-text-heading-3--font-weight: 600;
+  --ft-text-body-regular: 1rem;
+  --ft-text-body-regular--line-height: 1.625rem;
+  --ft-text-body-regular--letter-spacing: -0.025rem;
+  --ft-text-body-regular--font-weight: 400;
+  --ft-text-body-small-regular: 0.875rem;
+  --ft-text-body-small-regular--line-height: 1.125rem;
+  --ft-text-body-small-regular--letter-spacing: -0.01875rem;
+  --ft-text-body-small-regular--font-weight: 400;
+  --ft-text-footnote-regular: 0.8125rem;
+  --ft-text-footnote-regular--line-height: 1.125rem;
+  --ft-text-footnote-regular--font-weight: 400;
+  --ft-text-caption-regular: 0.75rem;
+  --ft-text-caption-regular--line-height: 1rem;
+  --ft-text-caption-regular--font-weight: 400;
+
+  /* ---- Weights, tracking, leading ---- */
+  --ft-font-weight-extralight: 200;
+  --ft-font-weight-light: 300;
+  --ft-font-weight-normal: 400;
+  --ft-font-weight-medium: 500;
+  --ft-font-weight-semibold: 600;
+  --ft-font-weight-bold: 700;
+  --ft-font-weight-black: 900;
+  --ft-tracking-tighter: -0.05em;
+  --ft-tracking-tight: -0.025em;
+  --ft-tracking-normal: 0em;
+  --ft-tracking-wide: 0.025em;
+  --ft-tracking-wider: 0.05em;
+  --ft-tracking-widest: 0.1em;
+  --ft-leading-tight: 1.25;
+  --ft-leading-snug: 1.375;
+  --ft-leading-normal: 1.5;
+  --ft-leading-relaxed: 1.625;
+
+  /* ---- Radius ---- */
+  --ft-radius-xs: 0.125rem;
+  --ft-radius-sm: 0.25rem;
+  --ft-radius-md: 0.375rem;
+  --ft-radius-lg: 0.5rem;
+  --ft-radius-xl: 0.75rem;
+  --ft-radius-2xl: 1rem;
+  --ft-radius-3xl: 1.5rem;
+  --ft-radius-4xl: 2rem;
+
+  /* ---- Shadows ---- */
+  --ft-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --ft-drop-shadow-xs: 0 1px 1px rgba(0, 0, 0, 0.05);
+  --ft-drop-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.15);
+  --ft-drop-shadow-md: 0 3px 3px rgba(0, 0, 0, 0.12);
+  --ft-drop-shadow-lg: 0 4px 4px rgba(0, 0, 0, 0.15);
+  --ft-drop-shadow-xl: 0 9px 7px rgba(0, 0, 0, 0.1);
+  --ft-drop-shadow-2xl: 0 25px 25px rgba(0, 0, 0, 0.15);
+
+  /* ---- Easing & transition ---- */
+  --ft-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ft-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ft-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ft-default-transition-duration: 0.15s;
+  --ft-default-transition-timing: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ---- Gray palette ---- */
+  --ft-gray-0: #fff;
+  --ft-gray-25: #fcfcfc;
+  --ft-gray-50: #f9f9f9;
+  --ft-gray-75: #f2f2f2;
+  --ft-gray-100: #ececec;
+  --ft-gray-200: #e3e3e3;
+  --ft-gray-300: #cdcdcd;
+  --ft-gray-400: #b4b4b4;
+  --ft-gray-500: #9b9b9b;
+  --ft-gray-600: #676767;
+  --ft-gray-700: #424242;
+  --ft-gray-800: #212121;
+  --ft-gray-900: #171717;
+  --ft-gray-950: #0d0d0d;
+
+  /* ---- Semantic surfaces (light, like reference) ---- */
+  --ft-white: #fff;
+  --ft-black: #000;
+  --ft-bg-primary: #fff;
+  --ft-bg-secondary: #e8e8e8;
+  --ft-bg-tertiary: #f3f3f3;
+  --ft-bg-elevated-primary: #fff;
+  --ft-bg-elevated-secondary: #f9f9f9;
+  --ft-main-surface-primary: #fff;
+  --ft-main-surface-secondary: var(--ft-gray-50);
+  --ft-main-surface-tertiary: var(--ft-gray-100);
+
+  /* ---- Borders ---- */
+  --ft-border-light: rgba(0, 0, 0, 0.05);
+  --ft-border-default: rgba(0, 0, 0, 0.1);
+  --ft-border-heavy: rgba(0, 0, 0, 0.15);
+
+  /* ---- Text ---- */
+  --ft-text-primary: #0d0d0d;
+  --ft-text-secondary: #5d5d5d;
+  --ft-text-tertiary: #8f8f8f;
+  --ft-text-placeholder: rgba(0, 0, 0, 0.7);
+
+  /* ---- Accent ---- */
+  --ft-blue-400: #0285ff;
+  --ft-blue-500: #0169cc;
+  --ft-text-accent: #66b5ff;
+  --ft-selection: #007aff;
+}

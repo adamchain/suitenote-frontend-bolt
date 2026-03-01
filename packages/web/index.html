@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Suitenote</title>
+    <meta name="description" content="Suitenote - The all-in-one platform to manage your business" />
+
+    <!-- Theme flash prevention - runs before CSS loads -->
+    <script>
+      (function() {
+        try {
+          var theme = localStorage.getItem('suitenote-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolved = theme === 'system' ? (prefersDark ? 'dark' : 'light') : (theme || 'dark');
+          document.documentElement.classList.remove('light', 'dark');
+          document.documentElement.classList.add(resolved);
+          document.documentElement.setAttribute('data-theme', resolved);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Prevent white flash - set background color immediately based on theme -->
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+      }
+      html.dark, html.dark body, :root:not(.light), :root:not(.light) body {
+        background-color: #0f0f10;
+      }
+      html.light, html.light body {
+        background-color: #ffffff;
+      }
+      /* Initial loading state before React mounts */
+      #initial-loader {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+        overflow: hidden;
+      }
+      html.dark #initial-loader, :root:not(.light) #initial-loader {
+        background-color: #0f0f10;
+      }
+      html.light #initial-loader {
+        background-color: #ffffff;
+      }
+      /* Animated dot grid - like landing page stars but with wave animation */
+      .dot-grid {
+        position: absolute;
+        inset: 0;
+        background-size: 48px 48px;
+        animation: dotWave 2s ease-in-out infinite;
+      }
+      html.dark .dot-grid, :root:not(.light) .dot-grid {
+        background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.15) 1px, transparent 0);
+      }
+      html.light .dot-grid {
+        background-image: radial-gradient(circle at 2px 2px, rgba(0,0,0,0.1) 1px, transparent 0);
+      }
+      /* Second layer offset for depth */
+      .dot-grid-overlay {
+        position: absolute;
+        inset: 0;
+        background-size: 48px 48px;
+        background-position: 24px 24px;
+        animation: dotWaveReverse 2.5s ease-in-out infinite;
+      }
+      html.dark .dot-grid-overlay, :root:not(.light) .dot-grid-overlay {
+        background-image: radial-gradient(circle at 2px 2px, rgba(59,130,246,0.3) 1px, transparent 0);
+      }
+      html.light .dot-grid-overlay {
+        background-image: radial-gradient(circle at 2px 2px, rgba(0,102,204,0.2) 1px, transparent 0);
+      }
+      /* Radial glow pulse in center */
+      .center-glow {
+        position: absolute;
+        width: 400px;
+        height: 400px;
+        border-radius: 50%;
+        animation: glowPulse 2s ease-in-out infinite;
+        pointer-events: none;
+      }
+      html.dark .center-glow, :root:not(.light) .center-glow {
+        background: radial-gradient(circle, rgba(59,130,246,0.15) 0%, transparent 70%);
+      }
+      html.light .center-glow {
+        background: radial-gradient(circle, rgba(0,102,204,0.1) 0%, transparent 70%);
+      }
+      /* Center logo - subtle and transparent */
+      .center-logo {
+        position: absolute;
+        width: 64px;
+        height: 64px;
+        object-fit: contain;
+        animation: logoPulse 3s ease-in-out infinite;
+        pointer-events: none;
+      }
+      html.dark .center-logo, :root:not(.light) .center-logo {
+        opacity: 0.12;
+        filter: brightness(0) invert(1);
+      }
+      html.light .center-logo {
+        opacity: 0.08;
+      }
+      @keyframes logoPulse {
+        0%, 100% { transform: scale(0.95); }
+        50% { transform: scale(1.05); }
+      }
+      @keyframes dotWave {
+        0%, 100% { opacity: 0.4; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.02); }
+      }
+      @keyframes dotWaveReverse {
+        0%, 100% { opacity: 0.6; transform: scale(1.02); }
+        50% { opacity: 0.2; transform: scale(1); }
+      }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 0.5; transform: scale(0.8); }
+        50% { opacity: 1; transform: scale(1.2); }
+      }
+    </style>
+
+    <!-- PWA / iOS Add to Home Screen -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Suitenote" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/app icons/apple-touch-icon-180x180.png" />
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#000000" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.suitenote.com/" />
+    <meta property="og:title" content="Suitenote" />
+    <meta property="og:description" content="The all-in-one platform to manage your business" />
+    <meta property="og:image" content="https://www.suitenote.com/share-image.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://www.suitenote.com/" />
+    <meta name="twitter:title" content="Suitenote" />
+    <meta name="twitter:description" content="The all-in-one platform to manage your business" />
+    <meta name="twitter:image" content="https://www.suitenote.com/share-image.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Initial loader shown before React mounts - hidden once app loads -->
+    <div id="initial-loader">
+      <div class="dot-grid"></div>
+      <div class="dot-grid-overlay"></div>
+      <div class="center-glow"></div>
+      <img src="/favicon.png" alt="" class="center-logo" />
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

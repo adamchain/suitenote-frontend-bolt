@@ -1,0 +1,39 @@
+{
+  "name": "standard-software",
+  "version": "1.0.0",
+  "description": "Business Operating System - One system to run any business",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "dev:all": "npm run build -w @standard/shared && concurrently \"npm:dev:shared\" \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:shared": "npm run dev -w @standard/shared",
+    "dev:api": "npm run dev -w @standard/api",
+    "dev:web": "npm run dev -w @standard/web",
+    "dev:portal": "npm run dev -w @standard/portal",
+    "build": "npm run build --workspaces --if-present",
+    "build:api": "npm run build -w @standard/api",
+    "build:web": "npm run build -w @standard/web",
+    "build:portal": "npm run build -w @standard/portal",
+    "start": "npm run start -w @standard/api",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "googleapis": "^171.4.0",
+    "node-cron": "^4.2.1",
+    "postmark": "^4.0.5",
+    "redis": "^5.10.0"
+  }
+}

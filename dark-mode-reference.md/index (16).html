@@ -1,0 +1,191 @@
+<html>
+ <head>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000;
+        }
+        .sidebar-item:hover {
+            background-color: #1f1f23;
+        }
+        .active-sidebar-item {
+            background-color: #1f1f23;
+        }
+        .card-bg {
+            background-color: #0f0f11;
+            border: 1px solid #1f1f23;
+        }
+        .card-bg:hover {
+            border-color: #3f3f46;
+        }
+  </style>
+ </head>
+ <body class="text-zinc-400">
+  <div class="flex h-screen">
+   <!-- Sidebar -->
+   <aside class="w-64 border-r border-zinc-800 flex flex-col bg-black">
+    <div class="p-4">
+     <div class="mb-8">
+      <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+       <circle cx="12" cy="12" r="10">
+       </circle>
+       <line x1="4.93" x2="19.07" y1="4.93" y2="19.07">
+       </line>
+      </svg>
+     </div>
+     <div class="relative mb-6">
+      <span class="absolute inset-y-0 left-0 flex items-center pl-3">
+       <i class="fas fa-search text-zinc-500 text-sm">
+       </i>
+      </span>
+      <input class="w-full bg-zinc-900 text-zinc-300 text-sm rounded-lg py-2 pl-10 pr-4 focus:outline-none border border-transparent focus:border-zinc-700" placeholder="Search ⌘K" type="text"/>
+     </div>
+     <nav class="space-y-1">
+      <a class="sidebar-item flex items-center px-3 py-2 text-sm font-medium rounded-lg transition-colors" href="#">
+       <i class="far fa-comment-alt w-5 mr-3">
+       </i>
+       Chat
+      </a>
+      <a class="sidebar-item flex items-center px-3 py-2 text-sm font-medium rounded-lg transition-colors" href="#">
+       <i class="fas fa-bars w-5 mr-3 rotate-90">
+       </i>
+       Voice
+      </a>
+      <a class="sidebar-item flex items-center px-3 py-2 text-sm font-medium rounded-lg transition-colors" href="#">
+       <i class="far fa-image w-5 mr-3">
+       </i>
+       Imagine
+      </a>
+      <a class="active-sidebar-item flex items-center px-3 py-2 text-sm font-medium rounded-lg text-white" href="#">
+       <i class="far fa-folder w-5 mr-3">
+       </i>
+       Projects
+      </a>
+      <a class="sidebar-item flex items-center px-3 py-2 text-sm font-medium rounded-lg transition-colors" href="#">
+       <i class="fas fa-history w-5 mr-3">
+       </i>
+       History
+      </a>
+     </nav>
+    </div>
+    <div class="mt-auto p-4 flex items-center justify-between">
+     <div class="flex items-center">
+      <img alt="User profile picture" class="w-8 h-8 rounded-full" height="32" src="https://replicate.delivery/xezq/HczPYUef7Gqzzkjh2BL0OmhCH9l4S3UKeLDV5xf1lpwqgeywC/out.png" width="32"/>
+     </div>
+     <button class="text-zinc-500 hover:text-white">
+      <i class="fas fa-angle-double-left">
+      </i>
+     </button>
+    </div>
+   </aside>
+   <!-- Main Content -->
+   <main class="flex-1 overflow-y-auto bg-black p-12">
+    <div class="max-w-4xl mx-auto">
+     <div class="flex justify-between items-center mb-8">
+      <h1 class="text-3xl font-semibold text-white">
+       Projects
+      </h1>
+      <button class="bg-zinc-900 hover:bg-zinc-800 text-white text-sm font-medium py-2 px-4 rounded-lg border border-zinc-800 flex items-center transition-colors">
+       <i class="fas fa-plus mr-2 text-xs">
+       </i>
+       Create project
+      </button>
+     </div>
+     <!-- Tabs -->
+     <div class="border-b border-zinc-800 mb-8">
+      <nav class="flex space-x-8">
+       <a class="pb-4 text-sm font-medium text-zinc-500 hover:text-zinc-300" href="#">
+        My Projects
+       </a>
+       <a class="pb-4 text-sm font-medium text-zinc-500 hover:text-zinc-300" href="#">
+        Shared with me
+       </a>
+       <a class="pb-4 text-sm font-medium text-white border-b-2 border-white" href="#">
+        Examples
+       </a>
+      </nav>
+     </div>
+     <!-- Grid -->
+     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <!-- Card 1 -->
+      <div class="card-bg p-6 rounded-xl cursor-pointer transition-all">
+       <div class="flex justify-between items-start mb-4">
+        <div class="flex items-center">
+         <i class="far fa-file-alt text-zinc-400 mr-3">
+         </i>
+         <h3 class="text-white font-medium">
+          Legal Document Reviewer
+         </h3>
+        </div>
+        <span class="text-xs text-zinc-500 font-medium">
+         Example
+        </span>
+       </div>
+       <p class="text-sm text-zinc-500 leading-relaxed">
+        Get expert analysis of U.S. legal documents
+       </p>
+      </div>
+      <!-- Card 2 -->
+      <div class="card-bg p-6 rounded-xl cursor-pointer transition-all">
+       <div class="flex justify-between items-start mb-4">
+        <div class="flex items-center">
+         <i class="fas fa-briefcase text-zinc-400 mr-3">
+         </i>
+         <h3 class="text-white font-medium">
+          Cover Letter Writer
+         </h3>
+        </div>
+        <span class="text-xs text-zinc-500 font-medium">
+         Example
+        </span>
+       </div>
+       <p class="text-sm text-zinc-500 leading-relaxed">
+        Craft tailored cover letters that align your experience with the job description
+       </p>
+      </div>
+      <!-- Card 3 -->
+      <div class="card-bg p-6 rounded-xl cursor-pointer transition-all">
+       <div class="flex justify-between items-start mb-4">
+        <div class="flex items-center">
+         <i class="far fa-file-alt text-zinc-400 mr-3">
+         </i>
+         <h3 class="text-white font-medium">
+          Writing Assistant
+         </h3>
+        </div>
+        <span class="text-xs text-zinc-500 font-medium">
+         Example
+        </span>
+       </div>
+       <p class="text-sm text-zinc-500 leading-relaxed">
+        Polish and improve any text for clarity, conciseness, and style.
+       </p>
+      </div>
+      <!-- Card 4 -->
+      <div class="card-bg p-6 rounded-xl cursor-pointer transition-all">
+       <div class="flex justify-between items-start mb-4">
+        <div class="flex items-center">
+         <i class="fas fa-apple-alt text-zinc-400 mr-3">
+         </i>
+         <h3 class="text-white font-medium">
+          Fitness Advice
+         </h3>
+        </div>
+        <span class="text-xs text-zinc-500 font-medium">
+         Example
+        </span>
+       </div>
+       <p class="text-sm text-zinc-500 leading-relaxed">
+        Plan workouts, nutrition, and fitness goals with evidence-based guidance
+       </p>
+      </div>
+     </div>
+    </div>
+   </main>
+  </div>
+ </body>
+</html>

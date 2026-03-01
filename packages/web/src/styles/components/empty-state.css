@@ -1,0 +1,21 @@
+/**
+ * EmptyState — no data / no results. Improves UX across modules.
+ */
+.sn-empty {
+  text-align: center;
+  padding: var(--sn-space-xl);
+  color: var(--sn-text-secondary);
+}
+
+.sn-empty h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--sn-text-primary);
+  margin: 0 0 8px 0;
+}
+
+.sn-empty p {
+  font-size: 14px;
+  margin: 0;
+  color: var(--sn-text-muted);
+}

@@ -1,0 +1,24 @@
+/**
+ * Modal — single overlay + panel. Delete custom modal CSS after migrating.
+ */
+.sn-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.sn-modal {
+  background: var(--sn-bg-card);
+  border: 1px solid var(--sn-border-subtle);
+  border-radius: var(--sn-radius-lg);
+  padding: 20px;
+  width: 480px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  box-shadow: var(--sn-shadow-hover);
+}

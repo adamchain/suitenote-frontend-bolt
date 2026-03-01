@@ -1,0 +1,14 @@
+/**
+ * Card — replaces styled divs across modules.
+ */
+.sn-card {
+  background: var(--sn-bg-card);
+  border: 1px solid var(--sn-border-subtle);
+  border-radius: var(--sn-radius-md);
+  padding: var(--sn-space-md);
+  box-shadow: var(--sn-shadow-card);
+}
+
+.sn-card:hover {
+  background: var(--sn-bg-hover);
+}

@@ -1,0 +1,41 @@
+/**
+ * Suitenote Design System — Grok/ChatGPT-style theme
+ * Single source of truth for product appearance.
+ * Import once in main.tsx. Components use var(--sn-*) or .sn-* classes.
+ */
+:root {
+  /* Colors (Grok/ChatGPT style) */
+  --sn-bg-main: #0b0f14;
+  --sn-bg-panel: #11161c;
+  --sn-bg-card: #151b22;
+  --sn-bg-hover: #1c232c;
+
+  --sn-text-primary: #e6edf3;
+  --sn-text-secondary: #9aa6b2;
+  --sn-text-muted: #6b7785;
+
+  --sn-accent: #4f9cff;
+  --sn-accent-hover: #6aa8ff;
+  --sn-danger: #ff5d5d;
+  --sn-success: #39d98a;
+
+  /* Borders */
+  --sn-border-subtle: #1f2730;
+  --sn-border-strong: #2b3642;
+
+  /* Radii */
+  --sn-radius-sm: 6px;
+  --sn-radius-md: 10px;
+  --sn-radius-lg: 14px;
+
+  /* Spacing */
+  --sn-space-xs: 6px;
+  --sn-space-sm: 10px;
+  --sn-space-md: 14px;
+  --sn-space-lg: 20px;
+  --sn-space-xl: 28px;
+
+  /* Shadows */
+  --sn-shadow-card: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --sn-shadow-hover: 0 6px 18px rgba(0, 0, 0, 0.45);
+}

@@ -1,0 +1,36 @@
+/**
+ * AppShell — application frame (sidebar + header + content).
+ * Use for full app chrome. No module should set page background after this.
+ */
+.sn-shell {
+  display: flex;
+  height: 100vh;
+  background: var(--sn-bg-main);
+  color: var(--sn-text-primary);
+}
+
+.sn-sidebar {
+  width: 240px;
+  background: var(--sn-bg-panel);
+  border-right: 1px solid var(--sn-border-subtle);
+}
+
+.sn-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.sn-header {
+  height: 60px;
+  border-bottom: 1px solid var(--sn-border-subtle);
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+}
+
+.sn-content {
+  flex: 1;
+  padding: 24px;
+  overflow: auto;
+}

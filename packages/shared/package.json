@@ -1,0 +1,24 @@
+{
+  "name": "@standard/shared",
+  "version": "1.0.0",
+  "description": "Shared types, constants, and utilities for Suitenote",
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "types": "./dist/esm/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc && tsc -p tsconfig.cjs.json && node ./scripts/postbuild.cjs",
+    "dev": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "typescript": "^5.3.3"
+  }
+}

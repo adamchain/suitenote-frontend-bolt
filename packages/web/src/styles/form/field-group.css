@@ -1,0 +1,14 @@
+/**
+ * FieldGroup — label + field. Fixes messy forms.
+ */
+.sn-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sn-label {
+  font-size: 13px;
+  color: var(--sn-text-secondary);
+  font-weight: 500;
+}

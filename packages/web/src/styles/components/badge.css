@@ -1,0 +1,26 @@
+/**
+ * Badge — statuses (Open, Won, Active, Overdue).
+ */
+.sn-badge {
+  background: var(--sn-bg-hover);
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--sn-text-secondary);
+  font-weight: 500;
+}
+
+.sn-badge-primary {
+  background: rgba(79, 156, 255, 0.2);
+  color: var(--sn-accent);
+}
+
+.sn-badge-success {
+  background: rgba(57, 217, 138, 0.2);
+  color: var(--sn-success);
+}
+
+.sn-badge-danger {
+  background: rgba(255, 93, 93, 0.2);
+  color: var(--sn-danger);
+}

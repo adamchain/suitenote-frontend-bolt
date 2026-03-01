@@ -1,0 +1,27 @@
+/**
+ * Table — CRM, contacts, leads, invoices. One style for all tables.
+ */
+.sn-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sn-table th {
+  text-align: left;
+  font-size: 12px;
+  color: var(--sn-text-muted);
+  padding: 10px;
+  border-bottom: 1px solid var(--sn-border-subtle);
+  font-weight: 500;
+}
+
+.sn-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--sn-border-subtle);
+  color: var(--sn-text-primary);
+  font-size: 14px;
+}
+
+.sn-table tbody tr:hover {
+  background: var(--sn-bg-hover);
+}

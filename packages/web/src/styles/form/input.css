@@ -1,0 +1,27 @@
+/**
+ * Input — same look as login page. Use in every module form.
+ */
+.sn-input {
+  width: 100%;
+  background: var(--sn-bg-panel);
+  border: 1px solid var(--sn-border-subtle);
+  padding: 10px 12px;
+  border-radius: var(--sn-radius-sm);
+  color: var(--sn-text-primary);
+  font-size: 14px;
+}
+
+.sn-input::placeholder {
+  color: var(--sn-text-muted);
+}
+
+.sn-input:focus {
+  outline: none;
+  border-color: var(--sn-accent);
+  box-shadow: 0 0 0 2px rgba(79, 156, 255, 0.2);
+}
+
+.sn-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

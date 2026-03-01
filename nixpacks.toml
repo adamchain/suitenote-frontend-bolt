@@ -1,0 +1,4 @@
+# Use npm install instead of npm ci to get correct native bindings for Linux
+# Explicitly install rollup linux binaries for Vite build
+[phases.install]
+cmds = ["npm install && npm install @rollup/rollup-linux-x64-gnu --save-optional"]
